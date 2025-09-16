@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "asset-allocation-helper"
+version = "0.1.0"
+description = "A custom script to help calculate asset allocation target"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "typer",
+    "polars[pyarrow]",
+    "fastexcel"
+]
+
+[project.scripts]
+allo = "main:app"
